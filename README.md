@@ -1,17 +1,31 @@
-# Keylight · free Web MIDI pilot
+# Keylight · Family piano studio
 
-Use a compatible browser to open index.html. On iPad try [MIDIWeb Browser](https://apps.apple.com/au/app/midiweb-browser/id6757226617) from 5of12. The developer describes the support purchases as optional. No subscription, Apple developer account, app signing or paid hosting is needed for this pilot. The browser is rated 16+ for unrestricted web access. Have an adult set it up and supervise use.
+[Open Keylight](https://tyferguson.github.io/keylight-piano/) inside [MIDIWeb Browser for iPad](https://apps.apple.com/au/app/midiweb-browser/id6757226617). The Australian store lists it as free with optional in-app purchases, rated 16+, requiring iPadOS 17.6 or later. An adult should set it up and supervise web access. Skip purchases. Keylight needs no account, subscription, hosted build, microphone, app signing or weekly refresh.
 
-1. Open the HTTPS page **inside MIDIWeb**. Use Make Available Offline. Do not depend on a normal bookmark or a Safari Home Screen shortcut. Open the saved copy and run the remaining checks there.
-2. Connect the piano directly via USB, headphones at the instrument, Local Control on and MIDI channel 1. Tap Connect MIDI and allow ordinary MIDI only. SysEx and microphone access are unnecessary. Pick the piano output if several are listed.
-3. Check middle C (60), soft and loud notes, chords, releases, sustain down/up, demo audio, Stop, unplug and reconnect. A virtual port may be present even when the piano is absent. Check the actual endpoint names.
-4. Mark several keys, quit the browser completely, switch to airplane mode, disable Wi-Fi, reopen the saved page, reconnect MIDI and verify the checked count, pedal and demo. Repeat after restarting the iPad. Losing access or key coverage is a failed test. Send no family data. Only the set of tested pitches is stored in localStorage. Nothing here backs it up.
-5. Keep the working saved page when trying updates. Saved copies may use different storage. Browser offloading, clearing site data and uninstalling can lose results. The installer page's host can log ordinary page requests, including IP addresses. The program has no remote assets or background requests. The Source link is for a voluntary download from the online page.
+## First session
 
-The pilot runs in an existing browser. There is no separate installed Keylight icon or weekly provisioning cycle. The browser controls storage, permissions and MIDI timing. A successful desktop simulation cannot establish iPad behaviour. If MIDI or offline saves require payment, stop.
+1. Copy https://tyferguson.github.io/keylight-piano/ into the address bar in MIDIWeb. Wait for **Who’s playing today?** Choose **Make Available Offline** in MIDIWeb. Open that saved copy for every lesson. A bookmark alone still depends on the network.
+2. Connect the piano's USB to Host port with a USB-C to USB-B data cable. Put wired headphones in the piano and start at low volume. Leave Local Control on, transpose at zero, one piano sound and MIDI channel 1. Keylight keeps iPad audio silent.
+3. Select **MIDI check → Connect MIDI**. Allow ordinary MIDI. Check the real piano is listed in both directions. If needed select its output. Play middle C and check C4, MIDI 60 and velocity. Try a chord, key releases and pedal down/up. Tap **Play demo** and listen through the piano. If the ports disappear, reconnect and choose **Rescan**.
+4. Go **Back → Fox → Open lesson → Start practice**. Find two black keys near the centre. Play the white key just to their left four times. Release it each time. The next recommendation should change. Bunny also starts with short activities, Bear is for junior musicians, and two adult profiles start with notation. Change names, pictures, learning style, goals and theme under **Family & backup**.
+5. **Back up family** and keep the JSON file private. If downloads fail, choose **Backup as text** and copy the entire text to a private local note. Test restoration using the file picker or paste and check. Review the listed players before replacing anything. CSV exports are for reviewing results only.
+6. Quit MIDIWeb, enable airplane mode, turn Wi-Fi off and reopen the saved copy. Verify previous progress, reconnect MIDI and repeat the demo. Repeat after restarting the iPad. Physical USB, audio, MIDI timing, offline storage and Files behaviour on the iPad still need verification. A failed check should be resolved before relying on stored history.
+
+## Learning
+
+* **Today** recommends a lesson or a review. Tap the player picture to switch. **Lessons** has a guided path, short explanations and an exercise builder. Choose any chapter. **Library** has 70 courses, favourites, three simplified public-domain studies and personal files. Start with Method Level 1. **Games** require MIDI. **Free play** records incoming MIDI. Save a take before leaving.
+* **Wait** pauses for the correct keys. **Follow** estimates your tempo and advances the other hand in short phrases. **Play along** scores after four count-in beats. **Performance** withholds hints. **Listen** sends to the selected piano. **Watch** runs silently when there is no output. Touch practice is silent and does not award mastery.
+* In **Settings**, choose bars, tempo using the adjacent controls, transposition, hand split, larger score, labels, loop, optional piano beat and other-hand playback. Use **Keys**, **Score**, **Roll** or **Both**. Imported hand assignments are estimates. Check the score against the original. Use MIDI, MusicXML, compressed MXL or ABC up to 2 MB. Export from MuseScore to MusicXML first.
+* Pitch accuracy is correct notes divided by expected notes plus extras. A full original-key pass on the piano needs 85% pitch accuracy and, for timed modes, 70% on time. Chord spread, note length, dynamics and pedal observations are coaching clues. A MIDI stream cannot identify finger choice or posture. Practice time estimates active playing during finished takes. Open pages, free play and abandoned attempts do not accumulate minutes.
+
+## Privacy and updates
+
+Profiles share one private browser store on this device. Anyone using that copy can read them. Progress, imports and recordings are never sent by the app. GitHub Pages can log ordinary page requests, including IP addresses. The page contains its runtime assets and has no analytics or background requests. Source code downloads require the online page.
+
+Back up before replacing a saved page, clearing data, updating the browser or changing devices. Keep the working copy until the replacement has passed the offline test. Saved pages can have separate storage. If a warning reports unavailable storage, export your changes before leaving. File imports and history share limited browser space.
 
 ## Rebuild
 
-Extract source.zip. Use Node 24, npm and Python 3.11+. Run `npm ci --ignore-scripts`, `npm run browser`, then `npm run test:browser` with Chrome installed. Only these browser commands apply to this focused archive. Deploy build/pages as static files. The web page is self-contained. source.zip provides the AGPL corresponding source and notices. The native iOS project has a separate build.
+Extract [source.zip](https://tyferguson.github.io/keylight-piano/source.zip). Use Node 24, npm and Python 3.11+ with Chrome installed. Run `npm ci --ignore-scripts`, `npm run browser` and `npm run test:browser`. The browser archive includes the converted exercises and the converter. No upstream checkout is needed to build. To regenerate drills, obtain the exact Pianio revision in course-inventory.json under .upstream/pianio and run `node scripts/curriculum.mjs`. The separate native packaging commands in package.json apply only to the full project. Serve the contents of build/pages together over HTTPS. Keep the AGPL source and notices available.
 
-[Browser developer](https://midiweb.app/) · [Release notes](https://midiweb.app/release-notes/) · [GitHub Pages and request logging](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
+[Browser developer](https://midiweb.app/) · [App versions and requirements](https://apps.apple.com/au/app/midiweb-browser/id6757226617) · [GitHub Pages request logging](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
