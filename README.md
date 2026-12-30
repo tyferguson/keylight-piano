@@ -7,9 +7,18 @@
 1. Copy https://tyferguson.github.io/keylight-piano/ into the address bar in MIDIWeb. Wait for **Who’s playing today?** Choose **Make Available Offline** in MIDIWeb. Open that saved copy for every lesson. A bookmark alone still depends on the network.
 2. Connect the piano's USB to Host port with a USB-C to USB-B data cable. Put wired headphones in the piano and start at low volume. Leave Local Control on, transpose at zero, one piano sound and MIDI channel 1. Keylight keeps iPad audio silent.
 3. Select **MIDI check → Connect MIDI**. Allow ordinary MIDI. Check the real piano is listed in both directions. If needed select its output. Play middle C and check C4, MIDI 60 and velocity. Try a chord, key releases and pedal down/up. Tap **Play demo** and listen through the piano. If the ports disappear, reconnect and choose **Rescan**.
-4. Go **Back → Fox → Open lesson → Start practice**. Find two black keys near the centre. Play the white key just to their left four times. Release it each time. The next recommendation should change. Bunny also starts with short activities, Bear is for junior musicians, and two adult profiles start with notation. Change names, pictures, learning style, goals and theme under **Family & backup**.
+4. Go **Back → Fox → Star Isles → Play**. Find two black keys near the centre. Play the white key just to their left four times. Release it each time. Pip the leaf dragon should hatch. Bunny also starts with short activities, Bear is for junior musicians, and two adult profiles start with notation. Change names, pictures, learning style, goals and theme under **Family & backup**.
 5. **Back up family** and keep the JSON file private. If downloads fail, choose **Backup as text** and copy the entire text to a private local note. Test restoration using the file picker or paste and check. Review the listed players before replacing anything. CSV exports are for reviewing results only.
 6. Quit MIDIWeb, enable airplane mode, turn Wi-Fi off and reopen the saved copy. Verify previous progress, reconnect MIDI and repeat the demo. Repeat after restarting the iPad. Physical USB, audio, MIDI timing, offline storage and Files behaviour on the iPad still need verification. A failed check should be resolved before relying on stored history.
+
+## Star Isles
+
+Use a child profile for the adventure. Star Isles opens on the next mission. Select Play, then play the lit keys on the real piano. Watch is silent. Listen plays the pattern through the selected MIDI output. In memory rounds, wait for Your turn or tap Hint. Hold notes until the ring fills, try a lighter or stronger key press for the feather and drum, and hold both glowing keys together in two-hand missions.
+
+* Complete each mission to light a star. A clean flight without hints earns a gem. Mistakes never remove rewards. Pause or leave and replay whenever you like.
+* The first mission on each of six islands hatches a companion. Choose **My friends** to switch companions. Pass different lessons and games to collect hats at 1, 3, 6 and 10 wins.
+* Finish three missions to reach the next island. Select a completed island and choose **Encore** for a fresh pattern. In **Free play**, use chords to make several friends dance together.
+* The guided lessons and reviews are below the map. Each player keeps a separate collection. Family backup includes progress and dress-up choices. Older backups still work.
 
 ## Learning
 
