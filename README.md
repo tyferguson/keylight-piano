@@ -11,6 +11,18 @@
 5. **Back up family** and keep the JSON file private. If downloads fail, choose **Backup as text** and copy the entire text to a private local note. Test restoration using the file picker or paste and check. Review the listed players before replacing anything. CSV exports are for reviewing results only.
 6. Quit MIDIWeb, enable airplane mode, turn Wi-Fi off and reopen the saved copy. Verify previous progress, reconnect MIDI and repeat the demo. Repeat after restarting the iPad. Physical USB, audio, MIDI timing, offline storage and Files behaviour on the iPad still need verification. A failed check should be resolved before relying on stored history.
 
+## Falling notes
+
+Open any player, then choose **Falling notes → Try a pattern → Start practice**. The first pattern uses five fingers for younger children and a two-hand exercise for older players. **Tips** shows the lesson instruction. For another piece, tap **Choose music** and pick a library item or import your own file.
+
+* After a four-beat lead-in, play as the lower end of each bar reaches the white line. Blue is left hand, gold is right. Long bars show how long to hold a note. Streaks count correct attacks, with timing required in Play along. Bar length is a guide for holding notes.
+* **Wait** stops for the correct key or the remaining notes in a chord. **Play along** keeps moving through mistakes. **Watch** previews silently. With MIDI output selected, **Listen** sends the preview to the piano. Use **Fit** for larger keys or switch to 88 keys. Choose 2, 4, 6 or 8 beats of music on screen.
+* Choose **Settings → Speed trainer** to start around half tempo (minimum 30 BPM). Each pass with at least 90% accuracy and, when scored, 90% timing adds approximately 5% of written speed up to full tempo. Tap **Stop** to end repetition. Select **Loop bar** on a result with a weak bar, then start practice. **Settings → Whole piece** restores the full range.
+* **Today’s practice set** in Lessons or Falling notes gives each player three pieces based on reviews and learning history. Use **Next** after each result. You can also start any one of the three directly.
+* Switch between **Falling**, **Keys**, **Roll**, **Both** and **Score** during ordinary lessons. Change **Lesson view** in player settings to remember a preference. Games and story challenges keep their own rules. Performance hides prompts during play.
+
+Before updating a saved copy, use **Family & backup → Back up family** in your existing copy. Open the live link in MIDIWeb, save it with **Make Available Offline**, then check the profiles and restore the private backup if needed.
+
 ## Choose a world
 
 Open a player and tap **Worlds** beside the settings button. Each player’s choice is saved in family backups. Changing worlds keeps your learning settings, history, awards and files. Continue using the same saved page for practice.
@@ -35,7 +47,7 @@ Use a child profile for the adventure. Star Isles opens on the next mission. Sel
 
 * **Today** recommends a lesson or a review. Tap the player picture to switch. **Lessons** has a guided path, short explanations and an exercise builder. Choose any chapter. **Library** has 70 courses, favourites, three simplified public-domain studies and personal files. Start with Method Level 1. **Games** require MIDI. **Free play** records incoming MIDI. Save a take before leaving.
 * **Wait** pauses for the correct keys. **Follow** estimates your tempo and advances the other hand in short phrases. **Play along** scores after four count-in beats. **Performance** withholds hints. **Listen** sends to the selected piano. **Watch** runs silently when there is no output. Touch practice is silent and does not award mastery.
-* In **Settings**, choose bars, tempo using the adjacent controls, transposition, hand split, larger score, labels, loop, optional piano beat and other-hand playback. Use **Keys**, **Score**, **Roll** or **Both**. Imported hand assignments are estimates. Check the score against the original. Use MIDI, MusicXML, compressed MXL or ABC up to 2 MB. Export from MuseScore to MusicXML first.
+* In **Settings**, choose bars, tempo using the adjacent controls, transposition, hand split, larger score, labels, loop, optional piano beat and other-hand playback. Use **Keys**, **Score**, **Roll**, **Both** or **Falling**. Imported hand assignments are estimates. Check the score against the original. Use MIDI, MusicXML, compressed MXL or ABC up to 2 MB. Export from MuseScore to MusicXML first.
 * Pitch accuracy is correct notes divided by expected notes plus extras. A full original-key pass on the piano needs 85% pitch accuracy and, for timed modes, 70% on time. Chord spread, note length, dynamics and pedal observations are coaching clues. A MIDI stream cannot identify finger choice or posture. Practice time estimates active playing during finished takes. Open pages, free play and abandoned attempts do not accumulate minutes.
 
 ## Privacy and updates
