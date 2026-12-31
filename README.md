@@ -11,6 +11,17 @@
 5. **Back up family** and keep the JSON file private. If downloads fail, choose **Backup as text** and copy the entire text to a private local note. Test restoration using the file picker or paste and check. Review the listed players before replacing anything. CSV exports are for reviewing results only.
 6. Quit MIDIWeb, enable airplane mode, turn Wi-Fi off and reopen the saved copy. Verify previous progress, reconnect MIDI and repeat the demo. Repeat after restarting the iPad. Physical USB, audio, MIDI timing, offline storage and Files behaviour on the iPad still need verification. A failed check should be resolved before relying on stored history.
 
+## Choose a world
+
+Open a player and tap **Worlds** beside the settings button. Each player’s choice is saved in family backups. Changing worlds keeps your learning settings, history, awards and files. Continue using the same saved page for practice.
+
+* **Star Isles** is the illustrated adventure for young children.
+* **Lumen Academy** is a magical school mystery for pre-teens. Begin a spell, then use the piano to light the symbols. Collect six spellbook clues through memory, reading, rhythm and two-hand trials. For memory, watch or listen before copying. The final spell draws on the spaces of the treble staff.
+* **After Hours** is a family-friendly concert tour for adults. At each of six venues play a soundcheck, a guided timed rehearsal and a live set from notation. Use the tempo controls to slow down. Pass the live set at concert tempo or faster with 95% pitch accuracy and 90% on time for a gold ticket.
+* **Classic Studio** opens directly on the lesson recommendation.
+
+The two longer adventures each use 18 parts. Both require a real MIDI keyboard for credit. Aim for 85% pitch accuracy plus 70% on time in timed rounds. Choose Listen to preview a part. Previous junior profiles with island progress keep Star Isles by default.
+
 ## Star Isles
 
 Use a child profile for the adventure. Star Isles opens on the next mission. Select Play, then play the lit keys on the real piano. Watch is silent. Listen plays the pattern through the selected MIDI output. In memory rounds, wait for Your turn or tap Hint. Hold notes until the ring fills, try a lighter or stronger key press for the feather and drum, and hold both glowing keys together in two-hand missions.
