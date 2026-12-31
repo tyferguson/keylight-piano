@@ -5,11 +5,17 @@
 ## First session
 
 1. Copy https://tyferguson.github.io/keylight-piano/ into the address bar in MIDIWeb. Wait for **Who’s playing today?** Choose **Make Available Offline** in MIDIWeb. Open that saved copy for every lesson. A bookmark alone still depends on the network.
-2. Connect the piano's USB to Host port with a USB-C to USB-B data cable. Put wired headphones in the piano and start at low volume. Leave Local Control on, transpose at zero, one piano sound and MIDI channel 1. Keylight keeps iPad audio silent.
+2. Connect the piano's USB to Host port with a USB-C to USB-B data cable. Put wired headphones in the piano and start at low volume. Leave Local Control on, transpose at zero, one piano sound and MIDI channel 1. The piano supplies all piano sounds. The iPad stays quiet unless you choose the optional spoken guide.
 3. Select **MIDI check → Connect MIDI**. Allow ordinary MIDI. Check the real piano is listed in both directions. If needed select its output. Play middle C and check C4, MIDI 60 and velocity. Try a chord, key releases and pedal down/up. Tap **Play demo** and listen through the piano. If the ports disappear, reconnect and choose **Rescan**.
 4. Go **Back → Fox → Star Isles → Play**. Find two black keys near the centre. Play the white key just to their left four times. Release it each time. Pip the leaf dragon should hatch. Bunny also starts with short activities, Bear is for junior musicians, and two adult profiles start with notation. Change names, pictures, learning style, goals and theme under **Family & backup**.
 5. **Back up family** and keep the JSON file private. If downloads fail, choose **Backup as text** and copy the entire text to a private local note. Test restoration using the file picker or paste and check. Review the listed players before replacing anything. CSV exports are for reviewing results only.
 6. Quit MIDIWeb, enable airplane mode, turn Wi-Fi off and reopen the saved copy. Verify previous progress, reconnect MIDI and repeat the demo. Repeat after restarting the iPad. Physical USB, audio, MIDI timing, offline storage and Files behaviour on the iPad still need verification. A failed check should be resolved before relying on stored history.
+
+## Piano basics with an Australian teacher
+
+Choose a player and open **Lessons → Piano basics → Hear teacher**. A shortcut appears on beginner home screens and in early lessons. **At the piano** covers sitting comfortably, relaxed hands, finger numbers, middle C and a five-finger position. **Reading music** explains lines and spaces, the treble and bass clefs and note values in four-four time. Tap a numbered step or **Next** when ready. Each step has an illustration and the complete text. **Stop voice** or **Text only** leaves the diagrams available. Closing the guide stops narration. In **Player settings → Teacher audio**, choose **Silent practice** to hide speech playback for that player.
+
+The ten AI-narrated clips are part of the saved page and play without a network connection. Pair a Bluetooth speaker in [iPad Settings](https://support.apple.com/en-au/guide/ipad/ipad913af4df/ipados) and choose it as the playback destination in Control Centre, or use the iPad speaker. Keep USB connected to the [ES60](https://www.kawai-global.com/en/products/digitalpianos/es/es60/specifications) and plug wired headphones into the piano for playing. These are independent outputs. The USB-MIDI cable cannot put the voice into the piano headphones or send piano audio to the Bluetooth speaker. Anyone nearby can hear the teacher on a speaker. Test the guide at low volume before practice.
 
 ## Falling notes
 
